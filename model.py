@@ -3,8 +3,8 @@ import torch.nn as nn
 import hparams as hp
 import utils
 
-from transformer.Models import Encoder, Decoder
-from transformer.Layers import Linear, PostNet
+from model.Models import Encoder, Decoder
+from model.Blocks import Linear, PostNet
 from modules import LengthRegulator, CBHG
 
 

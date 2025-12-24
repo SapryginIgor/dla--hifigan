@@ -1,0 +1,5 @@
+data/wavs/LJ001-0028.wav
+data/wavs/LJ001-0068.wav
+data/wavs/LJ002-0149.wav
+data/wavs/LJ002-0157.wav
+data/wavs/LJ002-0167.wav
